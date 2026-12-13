@@ -1,0 +1,14 @@
+### Serwis Produktów - sukces
+GET http://localhost:8001/products/123
+
+### Serwis Produktów - nieistniejący produkt
+GET http://localhost:8001/products/999
+
+### Serwis Magazynowy - sukces
+GET http://localhost:8002/stock/123
+
+### Serwis Magazynowy - nieistniejący produkt
+GET http://localhost:8002/stock/999
+
+### Serwis Magazynowy - istniejący produkt, zerowy stan
+GET http://localhost:8002/stock/125
